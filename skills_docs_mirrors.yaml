@@ -1,0 +1,9 @@
+version: 1
+mirrors:
+  - skill_id: fumadocs-full-documentation
+    repository: https://github.com/fuma-nama/fumadocs.git
+    source_path: apps/docs/content/docs
+    include:
+      - "**/*.md"
+      - "**/*.mdx"
+      - "**/meta.json"

@@ -1,0 +1,12 @@
+{
+  "commit": "9b9545fd82994ac34b896a2395b80529a63754b5",
+  "file_count": 168,
+  "include": [
+    "**/*.md",
+    "**/*.mdx",
+    "**/meta.json"
+  ],
+  "refreshed_at": "2026-06-10T15:29:16Z",
+  "repository": "https://github.com/fuma-nama/fumadocs.git",
+  "source_path": "apps/docs/content/docs"
+}
