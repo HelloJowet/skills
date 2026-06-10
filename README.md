@@ -4,7 +4,9 @@
 
 ## Install
 
-tbd
+```sh
+npx skills add https://github.com/HelloJowet/skills --skill fumadocs-full-documentation
+```
 
 ## Documentation Mirrors
 
