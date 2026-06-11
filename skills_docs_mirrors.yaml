@@ -7,3 +7,8 @@ mirrors:
       - "**/*.md"
       - "**/*.mdx"
       - "**/meta.json"
+  - skill_id: geoalchemy2-full-documentation
+    repository: https://github.com/geoalchemy/geoalchemy2.git
+    source_path: doc
+    include:
+      - "**/*.rst"

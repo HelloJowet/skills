@@ -1,6 +1,7 @@
 # Skills
 
 - `fumadocs-full-documentation` - full mirrored Fumadocs documentation from `fuma-nama/fumadocs`
+- `geoalchemy2-full-documentation` - full mirrored GeoAlchemy 2 documentation from `geoalchemy/geoalchemy2`
 
 ## Install
 

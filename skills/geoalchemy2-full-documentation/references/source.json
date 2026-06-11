@@ -1,0 +1,10 @@
+{
+  "commit": "ac0b2eb938610d2d2cd5983f5b66c337a78db9b3",
+  "file_count": 18,
+  "include": [
+    "**/*.rst"
+  ],
+  "refreshed_at": "2026-06-11T13:23:55Z",
+  "repository": "https://github.com/geoalchemy/geoalchemy2.git",
+  "source_path": "doc"
+}

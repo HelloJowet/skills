@@ -1,6 +1,6 @@
 # Fumadocs Documentation Index
 
-Generated from `https://github.com/fuma-nama/fumadocs.git` at commit `9b9545fd82994ac34b896a2395b80529a63754b5`.
+Generated from `https://github.com/fuma-nama/fumadocs.git` at commit `7a777226f1886235a7ca8f349e20055bac1b6398`.
 
 Use this index to choose a specific copied doc, then load only that file and any nearby `meta.json` needed for navigation context.
 
@@ -114,6 +114,11 @@ Use this index to choose a specific copied doc, then load only that file and any
 - [(framework)/search/orama-cloud.mdx](<docs/(framework)/search/orama-cloud.mdx>)
 - [(framework)/search/orama.mdx](<docs/(framework)/search/orama.mdx>)
 - [(framework)/search/typesense.mdx](<docs/(framework)/search/typesense.mdx>)
+
+## asyncapi
+
+- [asyncapi/index.mdx](<docs/asyncapi/index.mdx>)
+- [asyncapi/meta.json](<docs/asyncapi/meta.json>)
 
 ## cli
 
